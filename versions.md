@@ -1,5 +1,7 @@
 # Versions
 
+**18** The monster follows its visual guide: each upgrade changes its body, extra copies of an item show, and it has moves for its abilities (`89015d4`)
+
 **17** The monster is bigger, bulkier when it is heavy, and has a thin violet outline, so you can find it at a glance (`67d2a48`)
 
 **16** The new monster with its mask and blades, grass and wild ground on both maps, Maw is now Blade, and the shop no longer offers what you already carry (`562ebde`)
