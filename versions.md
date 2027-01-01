@@ -1,5 +1,7 @@
 # Versions
 
+**34** The game stutters far less when bots make up their minds, and the fog and small map cost less. Old generators to find and flocks of birds that startle. From the Long Night on, turrets hurt the Entity a little less every 30 seconds. (`e934c72`)
+
 **33** Building choices. From tier 3 on, a reactor can run on nuclear, wind, water, sun or heat, a turret can slow, reach far, burst up close or arc, and a wall can grow thorns. The new Mender patches damaged walls. The city runs about twice as fast. (`0f4a2ef`)
 
 **32** Life on the map: supply crates in the shops, herds of grazers, and car alarms. Both maps end in cliffs, ruins and blocked streets. The Entity's store is a wide window in the middle, with stronger Regrowth and three new ways to heal. The Borer digs harder and rests shorter. (`7b92436`)
