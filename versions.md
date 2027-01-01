@@ -1,5 +1,7 @@
 # Versions
 
+**23** Bases lie in abandoned alien shops, clefts in the rock and on steep hills instead of stone rings. The monster has lost its slime. (`9099117`)
+
 **22** The main menu stands on level ground again. (`be430c3`)
 
 **21** Hills: plain earth and stone on the bare slopes. (`a6553e4`)
