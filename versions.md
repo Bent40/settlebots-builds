@@ -1,5 +1,7 @@
 # Versions
 
+**25** New main menu. Nobody drops off ledges on foot any more: use the ramps and entrances. Online matches: find a match, vote for the map, and the Entity is drawn among those who want it (needs a server). (`1f4a841`)
+
 **24** Smoother ledges, the camera reaches every corner, a click on the small map looks there. Turrets must stand 18 m from the nest. Nine bugs fixed from a big playtest. (`c14c419`)
 
 **23** Bases lie in abandoned alien shops, clefts in the rock and on steep hills instead of stone rings. The monster has lost its slime. (`9099117`)
