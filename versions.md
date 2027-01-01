@@ -1,5 +1,7 @@
 # Versions
 
+**30** New sounds, all real recordings. Settlebots whistle like small droids, the Mould growls like an alligator, and a light guitar plays over the wind. When the monster is near, the birds fall silent and the guitar sinks. (`4f96bf5`)
+
 **29** The Borer has its own body: it bends as it turns, digs in head first, and shows what it bought. (`e1252f3`)
 
 **28** Maps twice as large, with streets, shops inside ruined buildings and bases of many sizes. The Entity goes on its knuckles until it stands upright, and travels faster while nobody is in view. The store marks what you can buy. (`ed93cc7`)
