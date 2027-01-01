@@ -1,5 +1,7 @@
 # Versions
 
+**35** A beast sleeps in two dens and can be woken for a large meal. Supply drops are announced and land away from everyone. A runaway crosses the map and pays whoever catches it. (`cbf0006`)
+
 **34** The game stutters far less when bots make up their minds, and the fog and small map cost less. Old generators to find and flocks of birds that startle. From the Long Night on, turrets hurt the Entity a little less every 30 seconds. (`e934c72`)
 
 **33** Building choices. From tier 3 on, a reactor can run on nuclear, wind, water, sun or heat, a turret can slow, reach far, burst up close or arc, and a wall can grow thorns. The new Mender patches damaged walls. The city runs about twice as fast. (`0f4a2ef`)
