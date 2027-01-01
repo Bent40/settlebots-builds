@@ -1,5 +1,7 @@
 # Versions
 
+**26** Your own health over the buttons, the price you pay beside your charge, and a closer camera for the Entity. An egg scene picks the Entity before a match, the end screen tells the story of the match, and there are house rules, a weekly twist, pings and chirps. (`aa33be7`)
+
 **25** New main menu. Nobody drops off ledges on foot any more: use the ramps and entrances. Online matches: find a match, vote for the map, and the Entity is drawn among those who want it (needs a server). (`1f4a841`)
 
 **24** Smoother ledges, the camera reaches every corner, a click on the small map looks there. Turrets must stand 18 m from the nest. Nine bugs fixed from a big playtest. (`c14c419`)
