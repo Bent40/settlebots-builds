@@ -1,5 +1,7 @@
 # Versions
 
+**32** Life on the map: supply crates in the shops, herds of grazers, and car alarms. Both maps end in cliffs, ruins and blocked streets. The Entity's store is a wide window in the middle, with stronger Regrowth and three new ways to heal. The Borer digs harder and rests shorter. (`7b92436`)
+
 **31** The planet has weather. Every few minutes a storm blows, with a warning first: spore fog, static storms, and a bloom that lights up under whoever walks through it. The house rules can turn it off. (`bba3d2d`)
 
 **30** New sounds, all real recordings. Settlebots whistle like small droids, the Mould growls like an alligator, and a light guitar plays over the wind. When the monster is near, the birds fall silent and the guitar sinks. (`4f96bf5`)
