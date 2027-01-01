@@ -1,5 +1,7 @@
 # Versions
 
+**22** The main menu stands on level ground again. (`be430c3`)
+
 **21** Hills: plain earth and stone on the bare slopes. (`a6553e4`)
 
 **20** Hills, dips and winding ledges on both maps; the nest lies on a rise; buildings stand on gentle slopes. (`53ce1a9`)
