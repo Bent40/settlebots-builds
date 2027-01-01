@@ -1,5 +1,7 @@
 # Versions
 
+**38** Cracked rocks that open a second way into clefts, tall thickets to hide in, shutters in shop doorways, bridges behind the hills, and traits to borrow from creatures. (`60b5a90`)
+
 **37** Volume sliders, with sound at 30% at first, and general settings: window, sharpness, frame rate, camera speed and more. They open from the menu and from the pause. (`872ee32`)
 
 **36** The round buttons can be clicked again. They blinked under the mouse and lost the click. (`7e9c087`)
