@@ -1,5 +1,7 @@
 # Versions
 
+**20** Hills, dips and winding ledges on both maps; the nest lies on a rise; buildings stand on gentle slopes. (`53ce1a9`)
+
 **19** Larger buildings and more space, new building models, and a new in-match interface (`c3b66bc`)
 
 **18** The monster follows its visual guide: each upgrade changes its body, extra copies of an item show, and it has moves for its abilities (`89015d4`)
