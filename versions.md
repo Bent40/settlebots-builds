@@ -1,5 +1,7 @@
 # Versions
 
+**24** Smoother ledges, the camera reaches every corner, a click on the small map looks there. Turrets must stand 18 m from the nest. Nine bugs fixed from a big playtest. (`c14c419`)
+
 **23** Bases lie in abandoned alien shops, clefts in the rock and on steep hills instead of stone rings. The monster has lost its slime. (`9099117`)
 
 **22** The main menu stands on level ground again. (`be430c3`)
