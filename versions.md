@@ -1,5 +1,7 @@
 # Versions
 
+**33** Building choices. From tier 3 on, a reactor can run on nuclear, wind, water, sun or heat, a turret can slow, reach far, burst up close or arc, and a wall can grow thorns. The new Mender patches damaged walls. The city runs about twice as fast. (`0f4a2ef`)
+
 **32** Life on the map: supply crates in the shops, herds of grazers, and car alarms. Both maps end in cliffs, ruins and blocked streets. The Entity's store is a wide window in the middle, with stronger Regrowth and three new ways to heal. The Borer digs harder and rests shorter. (`7b92436`)
 
 **31** The planet has weather. Every few minutes a storm blows, with a warning first: spore fog, static storms, and a bloom that lights up under whoever walks through it. The house rules can turn it off. (`bba3d2d`)
