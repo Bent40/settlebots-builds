@@ -1,5 +1,7 @@
 # Versions
 
+**29** The Borer has its own body: it bends as it turns, digs in head first, and shows what it bought. (`e1252f3`)
+
 **28** Maps twice as large, with streets, shops inside ruined buildings and bases of many sizes. The Entity goes on its knuckles until it stands upright, and travels faster while nobody is in view. The store marks what you can buy. (`ed93cc7`)
 
 **27** A new store for the Entity: each type has its own page with every rank, you can line up purchases, and sell for 70%. A second monster, the Borer, which digs. Bites pay less from Blade 8 on and a caught base pays half, so charge stays worth something. (`111177d`)
