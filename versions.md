@@ -1,5 +1,7 @@
 # Versions
 
+**27** A new store for the Entity: each type has its own page with every rank, you can line up purchases, and sell for 70%. A second monster, the Borer, which digs. Bites pay less from Blade 8 on and a caught base pays half, so charge stays worth something. (`111177d`)
+
 **26** Your own health over the buttons, the price you pay beside your charge, and a closer camera for the Entity. An egg scene picks the Entity before a match, the end screen tells the story of the match, and there are house rules, a weekly twist, pings and chirps. (`aa33be7`)
 
 **25** New main menu. Nobody drops off ledges on foot any more: use the ramps and entrances. Online matches: find a match, vote for the map, and the Entity is drawn among those who want it (needs a server). (`1f4a841`)
