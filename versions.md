@@ -1,5 +1,7 @@
 # Versions
 
+**37** Volume sliders, with sound at 30% at first, and general settings: window, sharpness, frame rate, camera speed and more. They open from the menu and from the pause. (`872ee32`)
+
 **36** The round buttons can be clicked again. They blinked under the mouse and lost the click. (`7e9c087`)
 
 **35** A beast sleeps in two dens and can be woken for a large meal. Supply drops are announced and land away from everyone. A runaway crosses the map and pays whoever catches it. (`cbf0006`)
