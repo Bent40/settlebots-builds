@@ -1,5 +1,7 @@
 # Versions
 
+**21** Hills: plain earth and stone on the bare slopes. (`a6553e4`)
+
 **20** Hills, dips and winding ledges on both maps; the nest lies on a rise; buildings stand on gentle slopes. (`53ce1a9`)
 
 **19** Larger buildings and more space, new building models, and a new in-match interface (`c3b66bc`)
