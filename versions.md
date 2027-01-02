@@ -1,5 +1,7 @@
 # Versions
 
+**43** Two monsters together are stronger: 80% health, 85% income, back after 60 seconds. (`6ddce3d`)
+
 **42** A map editor: change a copy of a map and play it against bots. (`dbf8763`)
 
 **41** A smarter Entity when bots play it: it rests before its last stand and turns away from bases that would kill it at once. (`7d7a620`)
