@@ -1,5 +1,7 @@
 # Versions
 
+**45** The city has six districts, a curved boulevard and new kinds of buildings. (`84f13b3`)
+
 **44** Shape and paint the ground in the map editor. (`7c8a500`)
 
 **43** Two monsters together are stronger: 80% health, 85% income, back after 60 seconds. (`6ddce3d`)
