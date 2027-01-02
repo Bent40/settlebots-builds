@@ -1,5 +1,7 @@
 # Versions
 
+**40** Matches with two monsters, by vote. They start weaker and hunt together. (`6b9e36b`)
+
 **39** Outfits to earn by playing: four for Settlebots and three for monsters, put on in the new wardrobe. (`e3dd898`)
 
 **38** Cracked rocks that open a second way into clefts, tall thickets to hide in, shutters in shop doorways, bridges behind the hills, and traits to borrow from creatures. (`60b5a90`)
