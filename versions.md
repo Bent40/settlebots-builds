@@ -1,5 +1,7 @@
 # Versions
 
+**42** A map editor: change a copy of a map and play it against bots. (`dbf8763`)
+
 **41** A smarter Entity when bots play it: it rests before its last stand and turns away from bases that would kill it at once. (`7d7a620`)
 
 **40** Matches with two monsters, by vote. They start weaker and hunt together. (`6b9e36b`)
