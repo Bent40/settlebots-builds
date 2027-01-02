@@ -1,5 +1,7 @@
 # Versions
 
+**39** Outfits to earn by playing: four for Settlebots and three for monsters, put on in the new wardrobe. (`e3dd898`)
+
 **38** Cracked rocks that open a second way into clefts, tall thickets to hide in, shutters in shop doorways, bridges behind the hills, and traits to borrow from creatures. (`60b5a90`)
 
 **37** Volume sliders, with sound at 30% at first, and general settings: window, sharpness, frame rate, camera speed and more. They open from the menu and from the pause. (`872ee32`)
