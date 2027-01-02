@@ -1,5 +1,7 @@
 # Versions
 
+**41** A smarter Entity when bots play it: it rests before its last stand and turns away from bases that would kill it at once. (`7d7a620`)
+
 **40** Matches with two monsters, by vote. They start weaker and hunt together. (`6b9e36b`)
 
 **39** Outfits to earn by playing: four for Settlebots and three for monsters, put on in the new wardrobe. (`e3dd898`)
